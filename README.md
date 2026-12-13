@@ -76,6 +76,7 @@ desafio-final-santander-ciberseguranca-dio-agent/
 └── docs/
     ├── glossary.md                    Glossário de termos
     └── youcom-mcp.md                  Configuração de busca com You.com
-Em constante evolução na área de tecnologia, com foco em qualidade e testes de software.
+
+#*Em constante evolução na área de tecnologia, com foco em qualidade e testes de software.*
 
 
