@@ -1,3 +1,5 @@
+
+
 Markdown
 # 🔴 DIO Agent — Desafio Final Santander Cibersegurança
 
@@ -77,6 +79,4 @@ desafio-final-santander-ciberseguranca-dio-agent/
     ├── glossary.md                    Glossário de termos
     └── youcom-mcp.md                  Configuração de busca com You.com
 
-#*Em constante evolução na área de tecnologia, com foco em qualidade e testes de software.*
-
-
+Em constante evolução na área de tecnologia, com foco em qualidade de software, testes e análise de segurança para entregar aplicações cada vez mais confiáveis e resilientes. 🚀
